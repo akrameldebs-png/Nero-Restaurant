@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | NERO Luxury Dining</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#110e0d',
+                        burgundy: '#631122',
+                        burgundyLight: '#9A1B30',
+                        beige: '#EBE5D9',
+                        brown: {
+                            dark: '#362217',
+                            light: '#8A5A44'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Playfair Display', 'serif'],
+                        body: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-dark text-beige font-body antialiased selection:bg-burgundy selection:text-beige">
+    <nav class="absolute w-full z-50">
+        <div class="container mx-auto px-6 py-8 flex justify-between items-center">
+            <div class="w-1/3 flex justify-start">
+                <a href="#" class="font-heading text-4xl font-bold tracking-widest text-beige uppercase"> Nero<span
+                        class="text-burgundy">.</span>
+                </a>
+            </div>
+            <div class="w-1/3 hidden md:flex justify-center">
+                <ul class="flex gap-12 text-sm uppercase tracking-[0.2em]">
+                    <li><a href="menu.html"
+                            class="text-beige hover:text-burgundy transition-colors duration-300">Menu</a></li>
+                    <li><a href="gal.html"
+                            class="text-beige hover:text-burgundy transition-colors duration-300">Gallery</a>
+                    </li>
+                    <li><a href="eve.html"
+                            class="text-beige hover:text-burgundy transition-colors duration-300">Events</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="w-1/3 flex justify-end">
+                <button id="open-menu-btn"
+                    class="block md:hidden text-beige hover:text-burgundy transition-colors cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="w-8 h-8">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3.75 6.75h16.5M3.75 12h16.5M12 17.25h8.25" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu"
+            class="fixed inset-0 bg-dark z-[60] flex flex-col justify-center items-center opacity-0 pointer-events-none transition-opacity duration-500">
+            <button id="close-menu-btn"
+                class="absolute top-8 right-6 text-beige hover:text-burgundy transition-colors cursor-pointer"> <svg
+                    xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="w-10 h-10">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg> </button> 
+            <ul class="flex flex-col gap-10 text-center font-body text-xl uppercase tracking-[0.3em]">
+                <li><a href="index.html" class="text-beige hover:text-burgundy transition-colors">Home</a></li>
+                <li><a href="menu.html" class="text-beige hover:text-burgundy transition-colors">Menu</a></li>
+                <li><a href="gal.html" class="text-beige hover:text-burgundy transition-colors">Gallery</a></li>
+                <li><a href="eve.html" class="text-beige hover:text-burgundy transition-colors">Events</a></li>
+            </ul> 
+            <div
+                class="absolute bottom-10 w-32 h-[1px] bg-gradient-to-r from-transparent via-burgundyLight to-transparent">
+            </div>
+        </div>
+    </nav>
+
+    <section
+        class="relative  w-full min-h-[100vh] bg-[url('https://images.unsplash.com/photo-1519671482749-fd09871171dd?auto=format&fit=crop&w=2000&q=80')] bg-cover bg-center bg-no-repeat">
+
+        <div class="absolute inset-0 bg-gradient-to-r from-burgundy/90 via-dark/80 to-dark"></div>
+
+        <div
+            class="relative z-10 container mx-auto px-6 h-full flex flex-col justify-center items-start pt-24 md:pt-35">
+            <h3 class="font-body text-brown-light text-xs md:text-sm uppercase tracking-[0.4em] font-semibold mb-4">
+                Celebrate With Us
+            </h3>
+            <h1
+                class="font-heading text-6xl md:text-8xl font-bold tracking-wide text-beige mb-6 max-w-2xl leading-tight">
+                Private <br><span class="italic text-burgundyLight font-light">Dining & Events.</span>
+            </h1>
+            <p class="font-body text-beige/70 text-sm md:text-base max-w-lg font-light leading-relaxed">
+                Elevate your special moments. From intimate gatherings to grand celebrations, our spaces are designed to
+                host unforgettable experiences.
+            </p>
+        </div>
+    </section>
+
+    <section class="w-full py-24 md:py-32">
+        <div class="container mx-auto px-6 max-w-6xl">
+
+
+            <div class="flex flex-col md:flex-row gap-12 items-center mb-24 md:mb-32">
+                <div class="w-full md:w-1/2 flex flex-col justify-center">
+                    <h2 class="font-heading text-4xl text-beige mb-4">The NERO Room</h2>
+                    <h4 class="font-body text-burgundyLight text-xs uppercase tracking-widest mb-6">Up to 20 Guests</h4>
+                    <p class="font-body text-sm text-beige/60 leading-loose font-light mb-8">
+                        Our signature private dining room offers total seclusion. Enclosed by glass wine cellars and
+                        featuring a dedicated service team, it is the perfect setting for executive dinners, rehearsal
+                        dinners, and milestone birthdays.
+                    </p>
+                    <div>
+                        <a href="#"
+                            class="border-b border-brown-light pb-1 text-beige font-body text-xs uppercase tracking-widest hover:text-burgundy hover:border-burgundy transition-colors duration-300">Inquire
+                            Now</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 relative h-[400px] group overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80"
+                        alt="Private Dining"
+                        class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-burgundy via-dark/40 to-transparent opacity-80 mix-blend-multiply">
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row-reverse gap-12 items-center mb-24 md:mb-32">
+                <div class="w-full md:w-1/2 flex flex-col justify-center md:pl-12">
+                    <h2 class="font-heading text-4xl text-beige mb-4">Wine Tasting Nights</h2>
+                    <h4 class="font-body text-burgundyLight text-xs uppercase tracking-widest mb-6">Every Last Friday
+                    </h4>
+                    <p class="font-body text-sm text-beige/60 leading-loose font-light mb-8">
+                        Join our Sommelier for an exclusive journey through the world's finest vineyards. Each tasting
+                        is carefully paired with a bespoke 5-course menu crafted by our Executive Chef.
+                    </p>
+                    <div>
+                        <a href="#"
+                            class="border-b border-brown-light pb-1 text-beige font-body text-xs uppercase tracking-widest hover:text-burgundy hover:border-burgundy transition-colors duration-300">View
+                            Schedule</a>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 relative h-[400px] group overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80"
+                        alt="Wine Tasting"
+                        class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-brown-dark via-dark/50 to-transparent opacity-90 mix-blend-multiply">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="w-full pb-32 px-6">
+        <div class="container mx-auto max-w-4xl text-center">
+
+            <div class="relative p-[2px] bg-gradient-to-r from-brown-dark via-burgundyLight to-brown-dark rounded-sm">
+                <div class="bg-dark px-6 py-16 md:py-24 h-full flex flex-col items-center justify-center">
+                    <h2 class="font-heading text-4xl md:text-5xl text-beige mb-6">
+                        Plan Your <span class="italic text-burgundy font-light">Event.</span>
+                    </h2>
+                    <p class="font-body text-beige/60 text-sm max-w-md mx-auto mb-10 font-light">
+                        Our events team is ready to curate a bespoke experience tailored exactly to your vision. Contact
+                        us to receive our private dining brochure.
+                    </p>
+                    <a href="#"
+                        class="bg-transparent border border-burgundyLight text-beige px-10 py-4 font-body text-sm uppercase tracking-[0.2em] hover:bg-gradient-to-r hover:from-burgundy hover:to-burgundyLight transition-all duration-500">
+                        Request Brochure
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="w-full bg-[#0a0807] pt-24 pb-12 border-t border-brown-dark/20">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-8 text-center md:text-left mb-20">
+                <div class="flex flex-col items-center md:items-start">
+                    <a href="index.html"
+                        class="font-heading text-4xl font-bold tracking-widest text-beige uppercase mb-6">
+                        Nero<span class="text-burgundy">.</span>
+                    </a>
+                    <p class="font-body text-sm text-beige/50 leading-relaxed font-light max-w-xs">
+                        A culinary journey where fire meets flavor. Experience the finest dining in an atmosphere of
+                        pure luxury.
+                    </p>
+                </div>
+                <div class="flex flex-col items-center md:items-start">
+                    <h4 class="font-body text-brown-light text-xs uppercase tracking-[0.3em] font-semibold mb-6">Contact
+                    </h4>
+                    <p class="font-body text-sm text-beige/70 mb-3 font-light">123 Luxury Avenue, Miami, FL</p>
+                    <p class="font-body text-sm text-beige/70 mb-3 font-light">+1 (305) 555-0199</p>
+                    <p class="font-body text-sm text-beige/70 font-light">reservations@nerodining.com</p>
+                </div>
+                <div class="flex flex-col items-center md:items-start">
+                    <h4 class="font-body text-brown-light text-xs uppercase tracking-[0.3em] font-semibold mb-6">Hours
+                    </h4>
+                    <p class="font-body text-sm text-beige/70 mb-3 font-light"><span class="text-beige font-medium">Mon
+                            - Thu:</span> 5:00 PM - 11:00 PM</p>
+                    <p class="font-body text-sm text-beige/70 mb-3 font-light"><span class="text-beige font-medium">Fri
+                            - Sat:</span> 5:00 PM - 12:00 AM</p>
+                    <p class="font-body text-sm text-beige/70 font-light"><span
+                            class="text-beige font-medium">Sunday:</span> 4:00 PM - 10:00 PM</p>
+                </div>
+            </div>
+            <div
+                class="border-t border-brown-dark/30 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="font-body text-xs text-beige/40 tracking-widest uppercase text-center md:text-left">
+                    &copy; 2026 NERO Dining. All Rights Reserved.
+                </p>
+                <div class="flex gap-6 font-body text-xs text-beige/40 tracking-widest uppercase">
+                    <a href="#" class="hover:text-burgundy transition-colors">Instagram</a>
+                    <a href="#" class="hover:text-burgundy transition-colors">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        const openBtn = document.getElementById('open-menu-btn');
+        const closeBtn = document.getElementById('close-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('pointer-events-none');
+
+            mobileMenu.classList.toggle('opacity-0');
+            mobileMenu.classList.toggle('opacity-100');
+
+            document.body.classList.toggle('overflow-hidden');
+        }
+
+
+        openBtn.addEventListener('click', toggleMenu);
+        closeBtn.addEventListener('click', toggleMenu);
+    </script>
+
+</body>
+
+</html>

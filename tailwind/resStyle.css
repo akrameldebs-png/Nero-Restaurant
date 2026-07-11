@@ -1,0 +1,16 @@
+@import "tailindcss" ;
+
+@theme {
+
+    --color-dark: #110e0d;
+    --color-burgundy: #631122; 
+    --color-beige: #EBE5D0;
+    --color-brown-dark: #362217;
+    --color-browwn-light: #8A5A44;
+
+
+    --font-heading: 'playfair Display' , serif;
+    --font-body: 'Montserrat' , sans-serif ;
+
+    }
+    

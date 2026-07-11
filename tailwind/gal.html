@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | NERO Luxury Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script> tailwind.config = { theme: { extend: { colors: { dark: '#110e0d', burgundy: '#631122', burgundyLight: '#9A1B30', beige: '#EBE5D9', brown: { dark: '#362217', light: '#8A5A44' } }, fontFamily: { heading: ['Playfair Display', 'serif'], body: ['Montserrat', 'sans-serif'], } } } } </script>
+</head>
+
+<body class="bg-dark text-beige font-body antialiased selection:bg-burgundy selection:text-beige">
+    <nav class="absolute w-full z-50">
+        <div class="container mx-auto px-6 py-8 flex justify-between items-center">
+            <div class="w-1/3 flex justify-start">
+                <a href="#" class="font-heading text-4xl font-bold tracking-widest text-beige uppercase"> Nero<span
+                        class="text-burgundy">.</span>
+                </a>
+            </div>
+            <div class="w-1/3 hidden md:flex justify-center">
+                <ul class="flex gap-12 text-sm uppercase tracking-[0.2em]">
+                    <li><a href="menu.html"
+                            class="text-beige hover:text-burgundy transition-colors duration-300">Menu</a></li>
+                    <li><a href="gal.html"
+                            class="text-beige hover:text-burgundy transition-colors duration-300">Gallery</a>
+                    </li>
+                    <li><a href="eve.html"
+                            class="text-beige hover:text-burgundy transition-colors duration-300">Events</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="w-1/3 flex justify-end">
+                <button id="open-menu-btn"
+                    class="block md:hidden text-beige hover:text-burgundy transition-colors cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="w-8 h-8">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3.75 6.75h16.5M3.75 12h16.5M12 17.25h8.25" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu"
+            class="fixed inset-0 bg-dark z-[60] flex flex-col justify-center items-center opacity-0 pointer-events-none transition-opacity duration-500">
+            <button id="close-menu-btn"
+                class="absolute top-8 right-6 text-beige hover:text-burgundy transition-colors cursor-pointer"> <svg
+                    xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="w-10 h-10">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg> </button> 
+            <ul class="flex flex-col gap-10 text-center font-body text-xl uppercase tracking-[0.3em]">
+                <li><a href="index.html" class="text-beige hover:text-burgundy transition-colors">Home</a></li>
+                <li><a href="menu.html" class="text-beige hover:text-burgundy transition-colors">Menu</a></li>
+                <li><a href="gal.html" class="text-beige hover:text-burgundy transition-colors">Gallery</a></li>
+                <li><a href="eve.html" class="text-beige hover:text-burgundy transition-colors">Events</a></li>
+            </ul> 
+            <div
+                class="absolute bottom-10 w-32 h-[1px] bg-gradient-to-r from-transparent via-burgundyLight to-transparent">
+            </div>
+        </div>
+    </nav>
+    <header class="w-full pt-48 pb-16 text-center px-6">
+        <h3 class="font-body text-brown-light text-xs md:text-sm uppercase tracking-[0.4em] font-semibold mb-4"> Visual
+            Journey </h3>
+        <h1 class="font-heading text-6xl md:text-7xl font-bold tracking-wide text-beige mb-6"> The <span
+                class="italic text-burgundy font-light">Gallery.</span> </h1>
+        <div class="w-48 h-[2px] mx-auto bg-gradient-to-r from-transparent via-burgundyLight to-transparent mb-8"></div>
+        <p class="font-body text-beige/60 text-sm max-w-xl mx-auto font-light leading-relaxed"> A glimpse into the
+            ambiance, artistry, and elegance that defines the NERO dining experience. </p>
+    </header>
+    <section class="w-full pb-32">
+        <div class="container mx-auto px-6">
+            <div
+                class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 auto-rows-[300px] md:auto-rows-[400px]">
+
+                <div class="relative group overflow-hidden md:col-span-2 cursor-pointer"> <img
+                        src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=80"
+                        alt="Restaurant Interior"
+                        class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-110">
+
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#0a0807] via-[#0a0807]/40 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500">
+                    </div>
+                    <div
+                        class="absolute bottom-8 left-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <h3 class="font-heading text-3xl text-beige mb-2">The Dining
+                            Room</h3>
+                        <p class="font-body text-xs text-brown-light uppercase tracking-widest">Ambiance</p>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden md:row-span-2 cursor-pointer"> <img
+                        src="https://images.unsplash.com/photo-1572449043416-55f4685c9bb7?auto=format&fit=crop&w=800&q=80"
+                        alt="Pouring Wine"
+                        class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#0a0807] via-transparent to-transparent opacity-90">
+                    </div>
+                    <div
+                        class="absolute bottom-8 left-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <h3 class="font-heading text-2xl text-beige mb-2">Fine Pairings</h3>
+                        <p class="font-body text-xs text-burgundyLight uppercase tracking-widest">Wine Cellar</p>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80"
+                        alt="Chef Cooking"
+                        class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#0a0807] via-[#0a0807]/30 to-transparent opacity-80">
+                    </div>
+                    <div
+                        class="absolute bottom-6 left-6 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <h3 class="font-heading text-xl text-beige mb-1">The Fire</h3>
+                        <p class="font-body text-[10px] text-brown-light uppercase tracking-widest">Kitchen</p>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80"
+                        alt="Plated Food"
+                        class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#0a0807] via-[#0a0807]/30 to-transparent opacity-80">
+                    </div>
+                    <div
+                        class="absolute bottom-6 left-6 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <h3 class="font-heading text-xl text-beige mb-1">Artistry</h3>
+                        <p class="font-body text-[10px] text-brown-light uppercase tracking-widest">Culinary</p>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden md:col-span-2 cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=1200&q=80"
+                        alt="The Bar"
+                        class="w-full h-full object-cover transform transition-transform duration-1000 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-[#0a0807] via-[#0a0807]/50 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500">
+                    </div>
+                    <div
+                        class="absolute bottom-8 left-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <h3 class="font-heading text-3xl text-beige mb-2">The NERO Bar</h3>
+                        <p class="font-body text-xs text-brown-light uppercase tracking-widest">Mixology</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-20 flex justify-center"> <a href="#"
+                    class="group flex items-center gap-4 text-beige hover:text-burgundyLight transition-colors duration-300">
+                    <span class="font-body text-sm uppercase tracking-[0.2em]">Follow our Instagram</span> <span
+                        class="w-12 h-[1px] bg-beige group-hover:bg-burgundyLight transition-colors"></span> </a> </div>
+        </div>
+    </section>
+    <footer class="w-full bg-[#0a0807] pt-24 pb-12 border-t border-brown-dark/20">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-8 text-center md:text-left mb-20">
+                <div class="flex flex-col items-center md:items-start"> <a href="index.html"
+                        class="font-heading text-4xl font-bold tracking-widest text-beige uppercase mb-6"> Nero<span
+                            class="text-burgundy">.</span> </a>
+                    <p class="font-body text-sm text-beige/50 leading-relaxed font-light max-w-xs"> A culinary journey
+                        where fire meets
+                        flavor. Experience the finest dining in an atmosphere of pure luxury. </p>
+                </div>
+                <div class="flex flex-col items-center md:items-start">
+                    <h4 class="font-body text-brown-light text-xs uppercase tracking-[0.3em] font-semibold mb-6">Contact
+                    </h4>
+                    <p class="font-body text-sm text-beige/70 mb-3 font-light">123 Luxury Avenue, Miami, FL</p>
+                    <p class="font-body text-sm text-beige/70 mb-3 font-light">+1 (305) 555-0199</p>
+                    <p class="font-body text-sm text-beige/70 font-light">reservations@nerodining.com</p>
+                </div>
+                <div class="flex flex-col items-center md:items-start">
+                    <h4 class="font-body text-brown-light text-xs uppercase tracking-[0.3em] font-semibold mb-6">Hours
+                    </h4>
+                    <p class="font-body text-sm text-beige/70 mb-3 font-light"><span class="text-beige font-medium">Mon
+                            - Thu:</span> 5:00 PM - 11:00 PM</p>
+                    <p class="font-body text-sm text-beige/70 mb-3 font-light"><span class="text-beige font-medium">Fri
+                            - Sat:</span> 5:00 PM - 12:00 AM</p>
+                    <p class="font-body text-sm text-beige/70 font-light"><span
+                            class="text-beige font-medium">Sunday:</span> 4:00 PM - 10:00 PM</p>
+                </div>
+            </div>
+            <div
+                class="border-t border-brown-dark/30 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="font-body text-xs text-beige/40 tracking-widest uppercase text-center md:text-left"> &copy;
+                    2026 NERO Dining. All Rights Reserved. </p>
+                <div class="flex gap-6 font-body text-xs text-beige/40 tracking-widest uppercase"> <a href="#"
+                        class="hover:text-burgundy transition-colors">Instagram</a> <a href="#"
+                        class="hover:text-burgundy transition-colors">Facebook</a> </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        const openBtn = document.getElementById('open-menu-btn');
+        const closeBtn = document.getElementById('close-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('pointer-events-none');
+            mobileMenu.classList.toggle('opacity-0');
+            mobileMenu.classList.toggle('opacity-100');
+            document.body.classList.toggle('overflow-hidden');
+        }
+
+        openBtn.addEventListener('click', toggleMenu);
+        closeBtn.addEventListener('click', toggleMenu);
+    </script>
+</body>
+
+</html>
